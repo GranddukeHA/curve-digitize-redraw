@@ -1,0 +1,4 @@
+# Core pipeline is pure Python standard library (built-in PNG / baseline-JPEG decoders).
+# No third-party packages are required; this file intentionally declares none so that
+# `pip install -r requirements.txt` succeeds even in offline bare environments.
+# Optional (previews and progressive JPEG, when network is available): pillow>=9.0

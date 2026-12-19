@@ -1,0 +1,36 @@
+{
+  "_comment": "ILLUSTRATIVE EXAMPLE of the canonical meta.json shape (not an official test case). Pixel ticks below were measured from an 800x600 matplotlib render; omit tick_pixels to let digitize.py detect tick marks automatically.",
+  "title": "example: two line series",
+  "chart_type": "line",
+  "x_axis": {
+    "label": "t",
+    "scale": "linear",
+    "ticks": [
+      {"value": 0, "pixel": 100.0},
+      {"value": 2, "pixel": 224.0},
+      {"value": 4, "pixel": 348.0},
+      {"value": 6, "pixel": 472.0},
+      {"value": 8, "pixel": 596.0},
+      {"value": 10, "pixel": 720.0}
+    ],
+    "range": [0, 10]
+  },
+  "y_axis": {
+    "label": "v",
+    "scale": "linear",
+    "ticks": [
+      {"value": 0, "pixel": 534.0},
+      {"value": 20, "pixel": 441.6},
+      {"value": 40, "pixel": 349.2},
+      {"value": 60, "pixel": 256.8},
+      {"value": 80, "pixel": 164.4},
+      {"value": 100, "pixel": 72.0}
+    ],
+    "range": [0, 100]
+  },
+  "plot_box": [100, 72, 720, 534],
+  "series": [
+    {"name": "m1", "color": "#9467bd", "type": "line", "style": "solid"},
+    {"name": "m2", "color": "#8c564b", "type": "line", "style": "solid"}
+  ]
+}
